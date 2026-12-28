@@ -1,5 +1,5 @@
 'use strict';
-// COLE AQUI O LINK DO CHECKOUT DA YAMPI, entre as aspas. Vale para as duas páginas.
+// COLE AQUI O LINK DO CHECKOUT DA YAMPI, entre as aspas.
 const LINK_CHECKOUT='';
 if(LINK_CHECKOUT)document.querySelectorAll('[data-checkout]').forEach(a=>{a.href=LINK_CHECKOUT+(location.search?(LINK_CHECKOUT.includes('?')?'&':'?')+location.search.slice(1):'');});
 // Sem zoom de pinça no iPhone, que ignora a configuração da página.
