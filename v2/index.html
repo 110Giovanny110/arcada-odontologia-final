@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffd21f">
+<meta name="description" content="Sistema para consultório odontológico. Agenda, pacientes, caixa, estoque e retornos no seu computador, com pagamento único e sem mensalidade.">
+<title>Arcada | Sistema para dentistas, sem mensalidade</title>
+<link rel="preload" href="../assets/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../assets/arcada-icon.png" type="image/png"><link rel="stylesheet" href="estilo.css?v=1">
+<script src="../checkout.js?v=1" defer></script><script src="pagina.js?v=1" defer></script>
+</head>
+<body>
+<main>
+<section class="topo"><div class="caixa topo-grade">
+  <div class="topo-texto">
+    <h1>Quem confirmou? Quem precisa voltar? Quem não pagou?</h1>
+    <p>O Arcada é o sistema para dentista que responde isso na hora, direto no computador. Você paga uma vez e não tem mensalidade.</p>
+    <a class="botao" href="#oferta">Quero o Arcada no meu consultório</a>
+  </div>
+  <div class="painel" id="painel">
+    <p class="painel-dica">Toque e experimente:</p>
+    <div class="abas" role="tablist" aria-label="Perguntas do dia"><button type="button" role="tab" aria-selected="true" data-aba="confirmou">Confirmou?</button><button type="button" role="tab" aria-selected="false" data-aba="voltar">Vai voltar?</button><button type="button" role="tab" aria-selected="false" data-aba="pagou">Pagou?</button></div>
+    <div class="lista" id="lista" aria-live="polite">
+      <p class="resumo"><b>2 de 4</b> confirmaram para hoje</p>
+      <div class="linha"><span><b>Renata Lopes</b>10:30, avaliação</span><em class="ok">Confirmada</em></div>
+      <div class="linha"><span><b>Sérgio Antunes</b>11:30, restauração</span><button type="button">Confirmar</button></div>
+      <div class="linha"><span><b>Patrícia Nunes</b>14:00, limpeza</span><em class="ok">Confirmada</em></div>
+      <div class="linha"><span><b>Marcelo Rocha</b>16:00, limpeza</span><button type="button">Confirmar</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="dor"><div class="caixa dor-grade">
+  <div><h2>O caderno funciona até alguém perguntar:</h2>
+  <p class="fala">“Doutora, eu já paguei essa sessão?”</p>
+  <p>Aí você para o atendimento, vira página, abre o WhatsApp e procura o comprovante. O paciente espera na sua frente.</p></div>
+  <img src="../assets/caderno.webp" width="1080" height="462" loading="lazy" alt="Página de caderno com horários riscados e anotações de cobrança">
+</div></section>
+
+<section class="uso"><div class="caixa">
+  <h2>Olha como fica no Arcada</h2>
+  <article class="cena cena-g"><video src="../assets/agenda.mp4" poster="../assets/agenda.webp" width="960" height="640" muted loop playsinline preload="none" aria-label="Confirmação de consultas na agenda"></video><div><h3>O paciente respondeu? Um clique.</h3><p>A consulta muda para confirmada e você vê na hora quem ainda falta responder.</p></div></article>
+  <div class="duas">
+    <article class="cena"><video src="../assets/caixa.mp4" poster="../assets/caixa.webp" width="960" height="640" muted loop playsinline preload="none" aria-label="Registro de pagamento de um tratamento"></video><div><h3>Pagou uma parte? O saldo se ajusta.</h3><p>Você vê o que cada paciente já pagou e quanto falta do tratamento.</p></div></article>
+    <article class="cena"><video src="../assets/materiais.mp4" poster="../assets/materiais.webp" width="960" height="640" muted loop playsinline preload="none" aria-label="Estoque e agendamento de retorno"></video><div><h3>Quem sumiu aparece na lista.</h3><p>O Arcada mostra quem chamar para o retorno e qual material precisa repor.</p></div></article>
+  </div>
+</div></section>
+
+<section class="mensal"><div class="caixa">
+  <h2>Você paga uma vez. E acabou.</h2>
+  <div class="tabela" role="table" aria-label="Comparação">
+    <div role="row" class="cab"><span role="columnheader"></span><span role="columnheader">Sistema por assinatura</span><span role="columnheader">Arcada</span></div>
+    <div role="row"><b role="rowheader">Pagamento</b><span role="cell">Todo mês</span><span role="cell">Uma vez</span></div>
+    <div role="row"><b role="rowheader">Parou de pagar</b><span role="cell">Perde o acesso</span><span role="cell">Continua usando</span></div>
+    <div role="row"><b role="rowheader">Sem internet</b><span role="cell">Costuma parar</span><span role="cell">Funciona</span></div>
+    <div role="row"><b role="rowheader">Seus dados</b><span role="cell">No servidor deles</span><span role="cell">No seu computador</span></div>
+  </div>
+</div></section>
+
+<section class="vem"><div class="caixa vem-grade">
+  <div class="vem-foto"><img src="../assets/notebook.webp" width="960" height="830" loading="lazy" alt="Arcada aberto em um notebook"></div>
+  <div><h2>Tudo que vem no Arcada</h2>
+  <dl><div><dt>Painel</dt><dd>O resumo do dia ou do período que você escolher.</dd></div><div><dt>Agenda</dt><dd>Quem vem, a que horas e se confirmou.</dd></div><div><dt>Clientes</dt><dd>Cadastro e histórico de cada paciente.</dd></div><div><dt>Tratamentos</dt><dd>Orçamento, sessões feitas e o que falta.</dd></div><div><dt>Caixa</dt><dd>O que entrou, o que saiu e o que está em aberto.</dd></div><div><dt>Materiais</dt><dd>Quantidade, lote, validade e aviso para repor.</dd></div><div><dt>Retornos</dt><dd>A lista de pacientes para chamar.</dd></div></dl></div>
+</div></section>
+
+<section class="bonus"><div class="caixa">
+  <h2>E as mensagens já vão prontas</h2>
+  <p class="intro">São três materiais em PDF. Você copia, troca o nome e envia.</p>
+  <div class="bonus-grade">
+    <article><img src="../assets/bonus-1.webp" width="600" height="800" loading="lazy" alt="Capa do Roteiro da recepção"><h3>Roteiro da recepção</h3><p>Do “quanto custa?” até o horário marcado.</p></article>
+    <article><img src="../assets/bonus-2.webp" width="600" height="800" loading="lazy" alt="Capa de Cobrança sem constranger"><h3>Cobrança sem constranger</h3><p>Para o paciente que passou da data.</p></article>
+    <article><img src="../assets/bonus-v4-retornos.webp" width="480" height="640" loading="lazy" alt="Capa de Mensagens para pacientes"><h3>Confirmação e retorno</h3><p>Para confirmar amanhã e chamar quem sumiu.</p></article>
+  </div>
+  <div class="conversa"><p class="legenda">Uma das mensagens de cobrança:</p><p class="balao">Oi, Tatiane, tudo bem? Não localizei o pagamento de R$ 400, que venceu dia 10. Pode ter passado batido. Consegue verificar para mim?</p></div>
+</div></section>
+
+<section class="oferta" id="oferta"><div class="caixa oferta-grade">
+  <div><h2>Leve o Arcada para o seu consultório</h2>
+  <ul><li>Sistema completo, com os sete módulos</li><li>Roteiro da recepção</li><li>Mensagens de cobrança</li><li>Mensagens de confirmação e retorno</li><li>7 dias de garantia</li></ul></div>
+  <div class="preco"><p>Pagamento único</p><strong><small>R$</small> 67</strong><p class="parcela">à vista ou 12x de R$ 6,93</p><a class="botao escuro" data-checkout href="#como">Quero o Arcada agora</a><p class="sem">Sem mensalidade. Nunca.</p></div>
+</div></section>
+
+<section class="garantia"><div class="caixa garantia-grade"><img src="../assets/garantia-arcada-v4.webp" width="600" height="600" loading="lazy" alt="Selo de garantia de 7 dias"><div><h2>Não serviu? Devolvemos tudo.</h2><p>Você tem 7 dias para usar o Arcada no seu consultório. Se não for para você, peça o cancelamento e receba o valor integral de volta.</p></div></div></section>
+
+<section class="como" id="como"><div class="caixa"><h2>Comece ainda hoje</h2>
+  <ol><li><h3>Baixe o arquivo</h3><p>Guarde o Arcada em uma pasta sua, no computador.</p></li><li><h3>Dê dois cliques</h3><p>Ele abre no navegador, como Chrome ou Edge. Sem instalar nada.</p></li><li><h3>Crie sua base</h3><p>Clique em “Criar minha base” e escolha onde salvar.</p></li><li><h3>Comece a usar</h3><p>Cadastre o primeiro paciente e marque a consulta.</p></li></ol>
+</div></section>
+
+<section class="duvidas"><div class="caixa"><h2>Ficou alguma dúvida?</h2>
+  <details open><summary>O que é o Arcada?</summary><p>É um arquivo que abre no navegador do computador, como Chrome ou Edge. Você usa sem instalação, sem conta Google e sem precisar do Excel.</p></details>
+  <details><summary>Não entendo de computador. Consigo usar?</summary><p>Se você abre um arquivo e preenche um formulário, consegue. As telas têm botões com o nome do que fazem: Agendar horário, Receber, Agendar retorno.</p></details>
+  <details><summary>Onde ficam os dados dos pacientes?</summary><p>No seu computador, em um arquivo que é só seu. Faça cópias de segurança e deixe o acesso apenas para quem trabalha com você.</p></details>
+  <details><summary>Dá para usar em mais de um computador?</summary><p>Você pode levar uma cópia da sua base para outro computador, mas os dados não sincronizam sozinhos. O melhor uso é em um computador só, na recepção ou na sua mesa.</p></details>
+  <details><summary>Substitui o prontuário?</summary><p>Não. O Arcada cuida da parte administrativa: agenda, pacientes, tratamentos, caixa, materiais e retornos.</p></details>
+</div></section>
+
+<section class="fim"><div class="caixa"><h2>Amanhã alguém vai perguntar de novo.</h2><p>Dessa vez, você abre o Arcada e responde.</p><a class="botao" href="#oferta">Quero o Arcada no meu consultório</a></div></section>
+</main>
+<footer><div class="caixa">Arcada Odontologia</div></footer>
+<div class="barra" id="barra" inert><span><b>R$ 67</b> uma vez só</span><a class="botao" href="#oferta">Quero o Arcada</a></div>
+</body></html>
